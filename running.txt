@@ -1,0 +1,8 @@
+ef20c4 | zodiac | 2026-12-01 | create README.md file
+c834fb8 | zodiac | 2026-12-01 | add README.md file
+46107ea | zodiac | 2026-12-01 | create java folder
+cfb835b | zodiac | 2026-12-01 | add random.txt
+09ef74d | zodiac | 2026-12-01 | add demo11.txt
+3aac688 | Alhikra staff | 2026-11-27 | my second commit
+e9cad3f | Alhikra staff | 2026-11-27 | this is my first commit
+f50b5df | Alhikra staff | 2026-11-27 | Add hello file
